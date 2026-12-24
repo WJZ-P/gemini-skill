@@ -21,7 +21,7 @@
   "license": "ISC",
   "description": "通过 CDP 操控 Gemini 网页进行 AI 问答与生图",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.27.1",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "puppeteer-core": "^24.39.1",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2",
